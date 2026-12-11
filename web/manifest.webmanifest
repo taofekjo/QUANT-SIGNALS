@@ -1,0 +1,11 @@
+{
+  "name": "QUANT SIGNALS",
+  "short_name": "QUANT SIGNALS",
+  "description": "Spot crypto market screening and creator content studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "lang": "ar",
+  "dir": "rtl"
+}
