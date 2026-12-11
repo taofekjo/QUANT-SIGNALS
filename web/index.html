@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="QUANT SIGNALS — Spot market intelligence and creator content studio.">
+  <link rel="manifest" href="/static/manifest.webmanifest">
+  <link rel="stylesheet" href="/static/styles.css">
+  <title>QUANT SIGNALS</title>
+</head>
+<body>
+  <header class="topbar">
+    <div><div class="brand">QUANT <span>SIGNALS</span></div><small data-i18n="subtitle">ذكاء سوق العملات الرقمية — Spot</small></div>
+    <div class="actions"><span class="mode">SPOT · PAPER</span><button id="language" class="ghost">EN</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow" data-i18n="eyebrow">لوحة مراقبة السوق</p>
+      <h1 data-i18n="title">اكتشف الفرص قبل الحركة</h1>
+      <p data-i18n="intro">فحص وتحليل تجريبي لأسواق Spot، دون تنفيذ تداول حقيقي.</p>
+      <div class="controls">
+        <button id="refresh" class="primary" data-i18n="refresh">تحديث الأسواق</button>
+        <select id="interval" aria-label="Timeframe"><option value="5m">5m</option><option value="15m" selected>15m</option><option value="1h">1h</option><option value="4h">4h</option><option value="1d">1d</option></select>
+      </div>
+      <p id="status" class="status" role="status">جاهز للفحص</p>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h2 data-i18n="markets">أعلى أسواق USDT الفورية</h2><span id="updated" class="muted">—</span></div>
+      <div class="table-wrap"><table><thead><tr><th data-i18n="pair">الزوج</th><th data-i18n="price">السعر</th><th data-i18n="change">التغير 24س</th><th data-i18n="volume">حجم USDT</th><th></th></tr></thead><tbody id="markets"><tr><td colspan="5">اضغط تحديث الأسواق للبدء.</td></tr></tbody></table></div>
+    </section>
+    <section class="panel" id="analysis-panel">
+      <h2 data-i18n="analysis">نتيجة التحليل</h2>
+      <div id="analysis" class="empty">اختر زوجاً من الجدول لعرض التحليل.</div>
+    </section>
+    <section class="panel">
+      <h2 data-i18n="creator">استوديو المحتوى</h2>
+      <p class="muted" data-i18n="creatorText">بعد مراجعة التحليل، جهّز مسودة قصيرة وهاشتاغات. النشر يتم يدوياً من حسابك.</p>
+      <div class="content-tools"><input id="contentSymbol" placeholder="BTCUSDT"><button id="makeCaption" class="secondary" data-i18n="caption">إنشاء مسودة</button></div>
+      <textarea id="caption" rows="5" placeholder="ستظهر هنا مسودة المحتوى والهاشتاغات..."></textarea>
+      <button id="copyCaption" class="ghost" data-i18n="copy">نسخ النص</button>
+    </section>
+    <footer>QUANT SIGNALS · <span data-i18n="footer">تحليل فقط — لا تداول حقيقي ولا ضمان للأرباح.</span></footer>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
