@@ -19,7 +19,7 @@ def test_content_pack_is_manual_and_disclaimed():
     assert body["score"] == 72
     assert body["publishing"] == "manual_only"
     assert "#BTC" in body["hashtags"]
-    assert "not" in body["disclaimer"].lower() or "لا" in body["disclaimer"]
+    assert "no live trading" in body["disclaimer"].lower()
 
 
 def test_content_rejects_non_usdt_pair():
